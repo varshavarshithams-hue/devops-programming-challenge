@@ -6,3 +6,5 @@ if __name__ == "__main__":
 
 def user_login():
     print('User logged in successfully')
+
+# End of script
